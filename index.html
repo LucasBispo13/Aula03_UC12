@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contador Simples</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: linear-gradient(135deg, #f0f4ff, #f7f0f8);
+            color: #20232a;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 1.5rem;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 2rem;
+            margin: 0 0 1rem;
+            color: #2d2b57;
+            letter-spacing: 0.02em;
+        }
+
+        #numero {
+            font-size: 4.5rem;
+            margin: 1rem 0;
+            color: #274060;
+            background: rgba(255, 255, 255, 0.9);
+            border: 2px solid #c7d0ea;
+            border-radius: 1rem;
+            padding: 1rem 2rem;
+            min-width: 12rem;
+            box-shadow: 0 12px 24px rgba(20, 34, 68, 0.08);
+        }
+
+        button {
+            font-size: 1rem;
+            padding: 0.85rem 1.4rem;
+            border: none;
+            border-radius: 0.85rem;
+            cursor: pointer;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+            margin: 0.5rem;
+            box-shadow: 0 10px 20px rgba(38, 58, 90, 0.12);
+        }
+
+        button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 14px 26px rgba(38, 58, 90, 0.16);
+        }
+
+        button:active {
+            transform: translateY(0);
+        }
+
+        button:first-of-type {
+            background: #ffe8e8;
+            color: #9f1f1f;
+        }
+
+        button:last-of-type {
+            background: #e7f8ea;
+            color: #186227;
+        }
+
+        @media (max-width: 520px) {
+            #numero {
+                font-size: 3rem;
+                padding: 0.9rem 1.2rem;
+                min-width: auto;
+            }
+
+            button {
+                width: 100%;
+                max-width: 18rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    
+    <h1>Contador simples em HTML, CSS e JavaScript</h1>
+
+    <h4 id="numero">0</h4>
+
+    <button style="color:rgba(124, 4, 4, 0.966);"onclick="alterarNumero(-1)">Diminuir número</button>
+
+    <button style="color:rgba(53, 206, 6, 0.87)"; onclick="alterarNumero(1)">Aumentar número</button>
+
+    <script>
+    /**
+     let numero =0;
+        
+     function diminuirNumero() {
+        let valorAtual = numero-1;
+        document.getElementById("numero").textContent = valorAtual
+
+        numero = valorAtual
+     }
+
+     function aumentarNumero() {
+        let valorAtual = numero +1;
+        document.getElementById("numero").textContent = valorAtual    
+
+         numero = valorAtual
+     
+     }
+    **/  
+        let numero =0;
+        function alterarNumero(valor){
+        numero += valor
+        document.getElementById("numero").textContent = numero
+        }
+    </script>
+
+</body>
+</html>
